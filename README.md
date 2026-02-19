@@ -1,4 +1,4 @@
-\## Incident Background
+## Incident Background
 
 
 
@@ -28,7 +28,7 @@ across the Cyber Kill Chain.
 
 
 
-\## Reconnaissance Phase
+## Reconnaissance Phase
 
 
 
@@ -38,7 +38,7 @@ Initial TCP SYN scanning activity was detected originating from
 
 
 
-!\[TCP SYN scan from 47.67.7.8 to 47.1.16.3](images/screen1.png)
+![TCP SYN scan from 47.67.7.8 to 47.1.16.3](images/screen1.png)
 
 
 
@@ -48,7 +48,7 @@ against host 47.142.18.1.
 
 
 
-!\[TCP SYN scan from 47.19.147.66 to 47.142.18.1](images/screen2.png)
+![TCP SYN scan from 47.19.147.66 to 47.142.18.1](images/screen2.png)
 
 
 
@@ -56,7 +56,7 @@ against host 47.142.18.1.
 
 
 
-\## Initial Access
+## Initial Access
 
 
 
@@ -64,7 +64,7 @@ Successful authentication was observed from host 47.19.147.66.
 
 
 
-!\[Successful login activity](images/screen3.png)
+![Successful login activity](images/screen3.png)
 
 
 
@@ -74,7 +74,7 @@ indicating potential exploitation attempts.
 
 
 
-!\[High activity traffic](images/screen4.png)
+![High activity traffic](images/screen4.png)
 
 
 
@@ -82,7 +82,7 @@ indicating potential exploitation attempts.
 
 
 
-\## Exploitation
+## Exploitation
 
 
 
@@ -92,7 +92,7 @@ with installation of the DoublePulsar backdoor using anonymous SMB access.
 
 
 
-!\[EternalBlue exploitation evidence](images/screen5.png)
+![EternalBlue exploitation evidence](images/screen5.png)
 
 
 
@@ -100,7 +100,7 @@ with installation of the DoublePulsar backdoor using anonymous SMB access.
 
 
 
-\## Command and Control (C2)
+## Command and Control (C2)
 
 
 
@@ -110,7 +110,7 @@ a reverse shell connection to 47.15.3.8:277.
 
 
 
-!\[Reverse shell traffic](images/screen6.png)
+![Reverse shell traffic](images/screen6.png)
 
 
 
@@ -118,7 +118,7 @@ a reverse shell connection to 47.15.3.8:277.
 
 
 
-\## Data Exfiltration
+## Data Exfiltration
 
 
 
@@ -126,17 +126,17 @@ The attacker accessed sensitive files.
 
 
 
-\### secret.txt
+### secret.txt
 
 
 
-!\[secret.txt exfiltration](images/screen7.png)
+![secret.txt exfiltration](images/screen7.png)
 
 
 
-\### secret\_agents.txt
+### secret_agents.txt
 
 
 
-!\[secret\_agents.txt exfiltration](images/screen8.png)
+![secret_agents.txt exfiltration](images/screen8.png)
 
